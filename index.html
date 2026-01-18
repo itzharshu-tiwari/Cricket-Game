@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cricket Game</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="criket-base">
+      <h1 class="main-heading">Bat Ball Stump Game</h1>
+      <div class="choice-btn">
+        <button class="btn" onclick="cricketGame('Bat')">
+          <img class="btn-img" src="images/bat.png" alt="Bat-image" />
+        </button>
+
+        <button class="btn" onclick="cricketGame('Ball')">
+          <img class="btn-img" src="images/ball.png" alt="Ball-image" />
+        </button>
+
+        <button class="btn" onclick="cricketGame('Stump')">
+          <img class="btn-img" src="images/stump.png" alt="Stump-image" />
+        </button>
+      </div>
+
+      <h3 class="result-txt" id="user-move"></h3>
+      <h3 class="result-txt" id="comp-move"></h3>
+      <h3 class="result-txt" id="result"></h3>
+      <h3 class="result-txt" id="score"></h3>
+      
+      <button class="reset-btn" onclick="resetScore()">Reset</button>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

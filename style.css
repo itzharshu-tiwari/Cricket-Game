@@ -1,0 +1,60 @@
+body{
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+  background: url("images/my-bg.jpg") center / cover no-repeat fixed;
+  font-family:cursive;
+}
+
+.main-heading{
+  color: rgb(158, 103, 25);
+  text-align: center;
+}
+.criket-base{
+  border: 1px solid rgb(58, 52, 52);
+  box-shadow: 2px 2px 10px rgb(255, 123, 0);
+  padding: 10px;
+}
+
+.choice-btn{
+  display: flex;
+  justify-content: center;
+}
+
+.result-txt{
+  color: rgb(111, 249, 37);
+  text-align: center;
+  box-shadow: 2px 2px 10px rgb(0, 255, 247);
+}
+.btn{
+  height: 150px;
+  margin: 5px;
+  border: none;
+  padding: 0;
+  background-color: rgba(255, 255, 255, 0);
+}
+.reset-btn{
+  margin-left: 45%;
+  background-color: rgba(0, 0, 0, 0.146);
+  color: rgb(254, 253, 253);
+  font-weight: 600;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid rgb(0, 255, 255);
+  box-shadow: 1px 1px 10px rgb(28, 226, 240);
+}
+.reset-btn:hover{
+  background-color: rgb(32, 97, 129);
+}
+
+.btn-img{
+  max-height: 150px;
+  cursor: pointer;
+  background-color: rgba(68, 175, 205, 0.395); 
+  box-shadow: 2px 2px 10px rgba(18, 18, 18, 0.788);
+  border-radius: 10px;
+}
+
+.btn-img:hover{
+  background-color: #26be3078;
+}
